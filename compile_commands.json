@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/belasolyom/Development/sb_web/builds/server",
+  "command": "/usr/bin/c++  -I/Users/belasolyom/Development/sb_web/thirdparty/nlohmann_json/include -std=c++17 -arch arm64 -o CMakeFiles/server.dir/src/main.cpp.o -c /Users/belasolyom/Development/sb_web/server/src/main.cpp",
+  "file": "/Users/belasolyom/Development/sb_web/server/src/main.cpp",
+  "output": "server/CMakeFiles/server.dir/src/main.cpp.o"
+}
+]
